@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up</title>
+</head>
+<body>
+    <form method="post">
+        <table>
+            <h1>Registration Form</h1>
+            <tr>
+                <td>Full Name</td>
+                <td><input type="text" placeholder="Enter full name" name="FullName" value="Anshu"></td>
+            </tr>
+
+            <tr>
+                <td>Email</td>
+                <td><input type="email" placeholder="Enter vaild Email" name="Email" value="anshu@gmail.com"></td>
+            </tr>
+
+            <tr>
+                <td>Password</td>
+                <td><input type="Password" name="Password" value="A@123"></td>
+            </tr>
+
+            <tr>
+                <td>Confirm Password</td>
+                <td><input type="Password" name="Confpassword" value="A@123"></td>
+            </tr>
+
+            <tr>
+                <td>Mobile No</td>
+                <td><input type="text" placeholder="Mobile no must contain 10 digit" name="Mobileno" value="9004412778"></td>
+            </tr>
+
+            <tr>
+                <td>Address</td>
+                <td>
+                    <textarea name="Address">Thane344</textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Birth Date</td>
+                <td><input type="date"max="2026-05-06"></td>
+            </tr>
+
+            <tr>
+                <td>Age</td>
+                <td><input type="number" min='1' max='120'></td>
+            </tr>
+
+            <tr>
+                <td>Gender</td>
+                <td>
+                    <input type="radio" name="gender" value="M" checked>Male
+                    <input type="radio" name="gender" value="F">Female
+                    <input type="radio" name="gender" value="O">Others
+                </td>
+            </tr>
+
+            <tr>
+                <td>Courses</td>
+                <td>
+                    <input type="radio" checked>Java FSD
+                    <input type="radio">DSDA
+                    <input type="radio" checked>Python full stack
+                </td>
+            </tr>
+
+            <tr>
+                <select>
+                    <option>Select Location</option>
+                    <option>Kalyan</option>
+                    <option>Thane</option>
+                    <option>kurla</option>
+                </select>
+            </tr>
+
+              
+
+            
+
+            <tr>
+                <td colspan="2"><input type="submit" value="Register" ></td>
+            </tr>
+
+            
+        </table>
+    </form>
+</body>
+</html>

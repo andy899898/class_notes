@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        /* tagname selector */
+
+        /* p{
+            color:red;
+        } */
+        
+        /* id selector Used in defined unique element */
+        /* #para{
+            color:aquamarine
+        } */
+         /* classname selector: group/multiple selection */
+        /* .cls{
+            background-color: blue;
+        } */
+
+        /* advanced selectors:css combinators */
+        /* space - descendent selector */
+/* 
+        div p{
+            color:purple;
+        } */
+
+        /* div .cls{
+            background-color: yellow;
+        } */
+      
+        /* child selector - selects ONLY immediate children */
+         div > p{
+            color:red;
+        }
+
+        /* div > .cls{
+            background-color: aquamarine;
+        } */
+
+        /* general sibling selectors- selects all p after the div */
+
+        /* div ~ p {
+            color:green;
+        } */
+        
+        /* +next sibling selector - p tag follows
+        (comes immediately after) the div */
+        /* div + p{
+            background-color: brown;
+        } */
+
+        /* list selectors */
+
+        /* p,h3{
+            font-family: Arial, Helvetica, sans-serif;
+        } */
+
+        /* universal selectors */
+/* 
+        *{
+            background-color: aqua;
+        } */
+    </style>
+</head>
+<body>
+    <div>
+        <h3>This is h3</h3>
+        <p>Paragraph 1, inside the div1</p>
+        <p class="cls">Paragraph 2, inside the div1</p>
+        <p>Paragraph 3, inside the div1</p>
+        <p class="cls">Paragraph 4, inside the div1</p>
+        <p>Paragraph 5, inside the div1</p>
+        <span>
+            <p>para inside the span</p>
+        </span>
+
+    </div>
+    <p id="para">paragraph 6, its after div1</p>
+    <h4 class="cls">Header</h4>
+    <p class="cls">paragraph 7, after div1</p>
+</body>
+</html>

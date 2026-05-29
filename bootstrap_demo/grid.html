@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <style>
+        .outer {
+            border: 2px solid green;
+            height: 500px;
+            /* width:200px; */
+        }
+
+        .inner {
+            border: 2px solid blue;
+            height: 300px;
+        }
+
+        .grandchild {
+            border: 2px solid green;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- <div class="outer row">
+        <div class="inner col-3">div1</div>
+        <div class="inner col-3">div2</div>
+        <div class="inner col-3">div3</div>
+        <div class="inner col-3">div4</div>
+    </div> -->
+
+    <!-- nesting -->
+    <div class="outer row">
+        <div class="inner col-3">div1</div>
+        <div class="inner col-3">div2</div>
+        <div class="inner col-3">div3</div>
+        <div class="inner col-3">nested div
+            <div class="row">
+                <div class="grandchild col-6">g1</div>
+                <div class="grandchild col-6">g2</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+</html>

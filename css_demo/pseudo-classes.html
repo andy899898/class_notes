@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo-classes</title>
+    <style>
+        div{
+            height: 80px;
+            background-color: pink;
+            display: flex;
+        }
+
+        ul{
+            display:flex;
+            
+        }
+
+        li{
+            margin: 3px;
+            list-style: none;
+        }
+
+        a{
+            text-decoration: none;
+        }
+
+        a:link{
+            /* unvisited link */
+            color:chocolate;
+        }
+        
+        a:visited{
+            /* visited link */
+            color: black;
+        }
+        a:hover{
+            color:rgb(4, 82, 82);
+            background-color: rgb(249, 14, 14);
+        }
+
+        a:active{
+            color:red;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="aboutus.html">About us</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+
+        </ul>
+    </div>
+</body>
+</html>
